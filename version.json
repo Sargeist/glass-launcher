@@ -1,1 +1,1 @@
-{"version": "2.1", "apk": "https://raw.githubusercontent.com/Sargeist/glass-launcher/main/GlassLauncher.apk", "notes": "Glass Cast: плавнее (адаптивный битрейт) и чётче (HEVC, оригинальное разрешение). OK во время трансляции показывает статистику."}
+{"version": "2.2", "apk": "https://raw.githubusercontent.com/Sargeist/glass-launcher/main/GlassLauncher.apk", "notes": "Glass Cast: плавный вывод кадров как в AirPlay, ТВ переключается на 60 Гц во время трансляции."}
