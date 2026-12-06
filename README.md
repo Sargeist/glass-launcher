@@ -1,41 +1,70 @@
 # Glass Launcher
 
-Лаунчер для Android TV и Google TV в стиле «жидкого стекла»: без рекламы и рекомендаций Google, всё лишнее можно скрыть. Работает на Android 8.0 и новее, проверен на TCL 43P7L.
+A clean, ad-free home screen for Android TV and Google TV, in a soft "liquid glass" style inspired by tvOS. No Google ads, no sponsored rows, no recommendations — just your apps, your inputs and the settings you actually use. Anything you don't need can be hidden.
 
-## Скачать
+Built for and tested on the **TCL 43P7L** (Google TV). Works on Android 8.0 and newer.
 
-Последняя версия: **[GlassLauncher.apk](https://github.com/Sargeist/glass-launcher/raw/main/GlassLauncher.apk)**
+![Home screen](screenshots/home.jpg)
 
-## Установка без флешки
+## Download
 
-1. На телевизоре установите из Google Play приложение **Downloader** (AFTVnews).
-2. В «Настройки → Система → Об устройстве» нажмите 7 раз на «Сборка», чтобы включить режим разработчика.
-3. В «Настройки → Приложения → Безопасность и ограничения → Неизвестные источники» разрешите установку для Downloader.
-4. В Downloader введите `github.com/Sargeist/glass-launcher/raw/main/GlassLauncher.apk` и установите файл.
+Latest version: **[GlassLauncher.apk](https://github.com/Sargeist/glass-launcher/raw/main/GlassLauncher.apk)**
 
-Можно и с телефона, через приложение **Send Files to TV**.
+> The interface is currently in Russian.
 
-## Трансляция экрана телефона (Glass Cast)
+## Screenshots
 
-Своя быстрая трансляция вместо стандартной: задержка около 0,1 с, 60 кадров/с, звук через телевизор.
+| | |
+|:---:|:---:|
+| ![Home with inputs row](screenshots/home-inputs.jpg) | ![All apps](screenshots/apps.jpg) |
+| **Home** — last app or input, apps and HDMI sources | **Apps** — every installed app, hidden ones included |
+| ![Control center](screenshots/control-center.jpg) | ![Settings](screenshots/settings.jpg) |
+| **Control center** — picture, sound, game mode, sleep timer, Wi-Fi | **Settings** — TV settings in one place, update check |
+| ![Wallpapers](screenshots/wallpapers.jpg) | |
+| **Wallpapers & screensaver** — six built-in themes | |
 
-1. На телевизоре откройте «Трансляция экрана» и наведите камеру телефона на QR-код: телевизор сам отдаст приложение. Или скачайте **[GlassCast.apk](https://github.com/Sargeist/glass-launcher/raw/main/GlassCast.apk)**.
-2. В Glass Cast выберите телевизор и нажмите «Транслировать».
-3. Первый раз разрешите телефон на телевизоре пультом. «Назад» на пульте завершает трансляцию.
+## Features
 
-Телефон на Android 8.0 и новее, звук с Android 10. Телефон и ТВ в одной сети.
+- **Everything the stock launcher does**, with its own look: apps with their official banners, HDMI and tuner inputs with HDMI-CEC device names, "continue watching", voice search, screen casting, TV settings.
+- **No ads or recommendations.** The home screen shows only what you put there.
+- **Hide or reorder anything** — apps, inputs, whole rows, control-center tiles. Press the pencil button (edit mode) or hold OK on a tile.
+- **Control center** with quick toggles: picture and sound modes, game mode, audio output, sleep timer, Wi-Fi, screensaver, restart.
+- **"Going to sleep" mode** — dims the screen in three steps, darker than the TV's own minimum brightness.
+- **Glass Cast** — fast phone-to-TV screen mirroring (see below).
+- **Wallpapers and screensaver** — six hand-drawn themes, each with its own colour palette, rendered smoothly with no banding.
+- **Fast.** Fully native Android UI, smooth on a budget TV; glow and shadows only on the focused item.
+- **Automatic updates** straight from this repository.
 
-## Обновления
+## Install (no USB stick needed)
 
-Лаунчер сам проверяет новые версии раз в 6 часов. Когда она выходит, появляется подсказка, а в «Настройки → Об устройстве» кнопка «Установить обновление». Достаточно нажать её и подтвердить установку. Настройки сохраняются.
+1. On the TV, install **Downloader** (by AFTVnews) from Google Play.
+2. Open *Settings → System → About* and click *Android TV OS build* 7 times to enable developer mode.
+3. In *Settings → Apps → Security & restrictions → Unknown sources*, allow Downloader to install apps.
+4. In Downloader, enter `github.com/Sargeist/glass-launcher/raw/main/GlassLauncher.apk` and install it.
 
-## Сделать главным экраном
+You can also send the APK from your phone with the **Send Files to TV** app.
 
-При первом запуске Glass сам предложит стать главным экраном и проведёт по шагам: откроет нужные экраны настроек, подскажет, куда нажать, и вернётся сам. Запустить мастер заново: **Настройки → Главный экран → «Сделать Glass главным экраном»**.
+## Make it your home screen
 
-Glass отключает стандартный лаунчер Google TV и его запасной экран (мастер настройки). Ничего не удаляется: «Вернуть стандартный экран Google TV» в том же меню включает всё обратно.
+On first launch Glass offers to become the home screen and walks you through it step by step: it opens the right settings pages, tells you what to press and comes back on its own. To run the wizard again: *Settings → Home screen → "Make Glass the home screen"*.
 
-## Для автора: как выпустить обновление
+Glass disables the stock Google TV launcher and its fallback setup screen. Nothing is uninstalled — *"Restore the stock Google TV screen"* in the same menu turns everything back on.
 
-1. Увеличить `versionCode`/`versionName` в `build.gradle` и `Launcher.VERSION`, собрать и подписать тем же ключом.
-2. Заменить `GlassLauncher.apk` и поднять `version` в `version.json`.
+## Glass Cast — phone screen mirroring
+
+A custom low-latency alternative to standard casting: about 0.1 s delay, 60 fps, sound through the TV.
+
+1. On the TV, open *Screen casting* and scan the QR code with your phone camera — the TV serves the app itself. Or download **[GlassCast.apk](https://github.com/Sargeist/glass-launcher/raw/main/GlassCast.apk)**.
+2. In Glass Cast, pick your TV and tap *Cast*.
+3. The first time, approve the phone on the TV with the remote. *Back* on the remote stops casting.
+
+Requires Android 8.0+ on the phone (audio from Android 10+), with the phone and TV on the same network.
+
+## Updates
+
+The launcher checks this repository for new versions on its own and installs them automatically. Your settings are kept. You can also check manually in *Settings → About*.
+
+## For the maintainer: publishing an update
+
+1. Bump `versionCode`/`versionName` in `build.gradle` and `Launcher.VERSION`, build and sign with the same release key.
+2. Replace `GlassLauncher.apk` and bump `version` in `version.json`.
